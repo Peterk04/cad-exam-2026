@@ -15,6 +15,7 @@ export const handler: SNSHandler = async (event) => {
     ...message,
     venueType: venueType,
     eventType: eventType,
+    ticketsSold: 0,
   } as DBEventItem;
   if (item.eventType === "Sport" && item.venueType === "Theatre") {
     throw new Error("A Sport event cannot be held in a Theatre venue");
